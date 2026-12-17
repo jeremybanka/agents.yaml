@@ -1,4 +1,4 @@
 version: 1
 documents:
-  - path: ./node_modules/vite-plus/AGENTS.md
+  - path: ../../node_modules/vite-plus/AGENTS.template.md
     description: The Unified Toolchain for the Web
