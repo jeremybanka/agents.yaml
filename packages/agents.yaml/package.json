@@ -24,8 +24,8 @@
 		"test:watch": "vp test watch"
 	},
 	"dependencies": {
-		"@clack/core": "1.6.0",
-		"@clack/prompts": "1.9.0",
+		"@clack/core": "1.6.1",
+		"@clack/prompts": "1.9.1",
 		"comline": "0.9.4",
 		"yaml": "2.9.1",
 		"zod": "4.6.7"
